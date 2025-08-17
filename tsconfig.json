@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src", // Source files is `src` folder
+    "outDir": "./dist", // Compiled JavaScript files will go into `dist` folder
+
+    // Environment Settings for ES Modules in Node.js
+    "module": "nodenext", // Enables modern Node.js module resolution (ESM)
+    "target": "esnext",  // Compiles to the latest ECMAScript features
+    "lib": ["esnext"],   // Includes standard library definitions for ESNext
+    "moduleResolution": "nodenext", // Resolves modules using Node.js's ES Module strategy
+    "esModuleInterop": true,        // Allows `import x from 'y'` for CommonJS modules
+   
+    // Other Outputs
+    "sourceMap": true,       // Generates source maps for debugging
+    "declaration": true,     // Generates `.d.ts` declaration files
+    "declarationMap": true,  // Generates source maps for declaration files
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true, // Enforce checking for undefined array/object access
+    "exactOptionalPropertyTypes": true, // Ensure optional properties are explicitly `undefined` if missing
+    "strict": true,                  // Enables all strict type-checking options
+
+    // Module-specific strictness and performance options
+    "verbatimModuleSyntax": false,    // Enforces strict `import`/`export` syntax for ESM
+    "isolatedModules": true,         // Ensures each file can be compiled independently (important for `ts-node` and bundlers)
+    "noUncheckedSideEffectImports": true, // Warns about imports that only have side effects
+    "moduleDetection": "force",      // Force module detection for all files
+    "skipLibCheck": true,            // Skips type checking of all declaration files (faster compilation)
+    "forceConsistentCasingInFileNames": true // Ensures consistent casing in file names when importing
+  },
+  "include": ["src/**/*"] // Include all files in the 'src' directory
+}
